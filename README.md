@@ -1,5 +1,7 @@
 # LidClose-Control
 
+> **Guide & Preview:** [amarnl.github.io/guides/lidclose-control.html](https://amarnl.github.io/guides/lidclose-control.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 Simple Windows batch utility (`LidClose_Control.bat`) using `powercfg` to quickly switch between **Keep Laptop ON when lid is closed** and **Normal sleep mode** (on AC and battery).
 
 ## Features
